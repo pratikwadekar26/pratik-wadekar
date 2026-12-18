@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>Pratik Wadekar | Digital Visiting Card</title>
+<style>
+:root{--gold:#d8b56d;--bg:#101010;--muted:#b9b3a7}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#292216 0,#101010 45%);color:#f7f3e9;font-family:Arial,Helvetica,sans-serif;min-height:100vh;padding:28px 16px}
+.card{max-width:470px;margin:0 auto;background:rgba(24,24,24,.97);border:1px solid rgba(216,181,109,.45);border-radius:24px;padding:32px 24px;box-shadow:0 18px 60px #0008}
+.avatar{width:86px;height:86px;border-radius:50%;margin:0 auto 16px;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:30px;font-weight:700;letter-spacing:1px}
+h1{text-align:center;margin:0;font-size:28px;letter-spacing:.3px}
+.tag{text-align:center;color:var(--gold);margin:8px 0 26px;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.section{color:var(--gold);font-size:12px;letter-spacing:2px;text-transform:uppercase;margin:24px 0 10px}
+.actions{display:grid;gap:10px}
+a.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:#f7f3e9;background:#292929;border:1px solid #484033;border-radius:13px;padding:14px 16px;font-size:15px;font-weight:600;transition:.15s}
+a.btn.primary{background:linear-gradient(135deg,#e3c782,#b88b3d);color:#17130b;border:0}
+a.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.note{text-align:center;color:var(--muted);font-size:12px;margin-top:22px;line-height:1.5}
+footer{text-align:center;color:#8e8779;font-size:11px;margin-top:18px}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="avatar">PW</div>
+  <h1>Pratik Wadekar</h1>
+  <div class="tag">Digital Visiting Card</div>
+
+  <div class="section">Contact</div>
+  <div class="actions">
+    <a class="btn primary" href="tel:+918149880773">☎ Call Me</a>
+    <a class="btn" href="https://wa.me/918149880773" target="_blank" rel="noopener">◉ WhatsApp</a>
+    <a class="btn" href="mailto:Pratik.wadekar26@gmail.com">✉ Email Me</a>
+    <a class="btn" href="./pratik-contact-only-v2.vcf" type="text/vcard" download="Pratik-Wadekar.vcf">＋ Add to Contacts</a>
+  </div>
+
+  <div class="section">Social Media</div>
+  <div class="actions">
+    <a class="btn" href="https://www.instagram.com/prateik.26/" target="_blank" rel="noopener">◎ Instagram · @prateik.26</a>
+    <a class="btn" href="https://www.facebook.com/prateik.26/" target="_blank" rel="noopener">f Facebook · @prateik.26</a>
+    <a class="btn" href="https://www.linkedin.com/in/prateik26/" target="_blank" rel="noopener">in LinkedIn · prateik26</a>
+  </div>
+  <p class="note">Choose any option above. You can call, message, email, visit a profile, or save Pratik's contact.</p>
+  <footer>Pratik Wadekar</footer>
+</main>
+</body>
+</html>
